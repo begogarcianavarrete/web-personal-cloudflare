@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Begoña García — Desarrollo Web Full Stack</title>
+  <meta name="description" content="Web personal de Begoña García. Desarrollo web Full Stack con Python, SQL, SQLAlchemy, principios SOLID, IA aplicada con Google Antigravity y despliegue en Cloudflare Pages." />
+  <meta name="author" content="Begoña García" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ECE7DF'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23B93F1C'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body id="inicio">
+  <!-- Cabecera -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand">
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        <span>Begoña García</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <a href="#sobre-mi" class="nav-link">A qué me dedico</a>
+        <a href="#formacion" class="nav-link">Formación</a>
+        <a href="#herramientas" class="nav-link">Herramientas</a>
+        <a href="#contacto" class="btn btn-primary btn-small">Contactar</a>
+      </nav>
+
+      <button
+        id="menu-toggle"
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Abrir menú"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+
+    <nav id="mobile-menu" class="nav-mobile" aria-label="Navegación móvil">
+      <a href="#sobre-mi" class="nav-link">A qué me dedico</a>
+      <a href="#formacion" class="nav-link">Formación</a>
+      <a href="#herramientas" class="nav-link">Herramientas</a>
+      <a href="#contacto" class="nav-link">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Presentación de desarrollo web -->
+    <section class="hero">
+      <span class="hero-watermark" aria-hidden="true">Begoña</span>
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            01 — Desarrollo Web Full Stack
+          </span>
+          <h1 class="hero-title title-reveal">
+            Begoña García.<br />
+            Código con <span class="rust-italic">buen criterio.</span>
+          </h1>
+          <p class="hero-slogan">
+            Construyo aplicaciones web con lógica sólida en Python, bases de datos bien pensadas y flujos asistidos por inteligencia artificial; todo ello con paciencia, curiosidad y la firme convicción de que casi cualquier error se arregla leyendo bien el mensaje (después de respirar hondo).
+          </p>
+
+          <div class="hero-actions">
+            <a href="#sobre-mi" class="btn btn-primary">Sobre mí</a>
+            <a href="#herramientas" class="btn btn-secondary">Ver herramientas</a>
+          </div>
+
+          <div class="hero-tags" aria-label="Resumen técnico">
+            <span class="editorial-tag editorial-tag--dark">Full Stack</span>
+            <span class="editorial-tag">Python &amp; SQL</span>
+            <span class="editorial-tag">IA &amp; Agentes</span>
+            <span class="editorial-tag">Cloudflare Pages</span>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Resumen de perfil">
+          <div class="hero-card-top">
+            <span>Perfil técnico</span>
+            <span>En formación continua</span>
+          </div>
+          <p class="hero-card-quote">
+            De la idea en papel a la web publicada, cuidando tanto la <span class="rust-italic">arquitectura</span> como los detalles.
+          </p>
+          <div class="hero-card-meta">
+            <div>
+              <strong>Especialidad</strong>
+              <span>Backend Python, SQL e IA aplicada</span>
+            </div>
+            <div>
+              <strong>Despliegue</strong>
+              <span>GitHub + Cloudflare Pages</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Presentación de a lo que me dedico -->
+    <section id="sobre-mi" class="section section-cream">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            02 — A qué me dedico
+          </span>
+          <h2 class="section-title title-reveal">
+            A dar orden a la lógica, los datos y <span class="rust-italic">las ideas.</span>
+          </h2>
+          <p>
+            Me dedico a diseñar y desarrollar proyectos web completos: desde estructurar la lógica en Python y modelar bases de datos relacionales hasta conectar interfaces limpias y publicarlas en producción.
+          </p>
+          <p>
+            Actualmente sigo profundizando en el <strong>Máster de Desarrollo Web Full Stack</strong>, donde combino buenas prácticas de ingeniería (como los principios SOLID y el uso de ORM con SQLAlchemy) con herramientas modernas de inteligencia artificial y automatización para trabajar de forma más ágil y sin perder el control del código.
+          </p>
+        </div>
+
+        <div class="about-pillars">
+          <article class="pillar-item reveal">
+            <div class="pillar-head">
+              <h3>Desarrollo Backend y Datos</h3>
+              <span class="pillar-num">01</span>
+            </div>
+            <p>
+              Modelado de tablas, consultas SQL, relaciones y arquitectura limpia para que los datos estén siempre en su sitio y no den sustos los lunes.
+            </p>
+          </article>
+
+          <article class="pillar-item reveal">
+            <div class="pillar-head">
+              <h3>Desarrollo Asistido por IA</h3>
+              <span class="pillar-num">02</span>
+            </div>
+            <p>
+              Uso de entornos como Google Antigravity, NotebookLM, Stitch y protocolo MCP para prototipar, documentar y acelerar flujos con criterio técnico.
+            </p>
+          </article>
+
+          <article class="pillar-item reveal">
+            <div class="pillar-head">
+              <h3>Publicación en la Web</h3>
+              <span class="pillar-num">03</span>
+            </div>
+            <p>
+              Control de versiones con Git y GitHub y despliegue continuo en Cloudflare Pages para que cada proyecto sea rápido, seguro y accesible.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Formación y Certificados -->
+    <section id="formacion" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            03 — Formación y Certificaciones
+          </span>
+          <h2 class="section-title title-reveal">
+            Módulos cursados y <span class="rust-italic">certificados.</span>
+          </h2>
+          <p class="section-lead">
+            Recorrido formativo paso a paso, con acceso preparado para cada certificado obtenido y el detalle del módulo actual de IA.
+          </p>
+        </div>
+
+        <div class="certs-grid">
+          <!-- 1 -->
+          <article class="cert-card reveal">
+            <div>
+              <span class="cert-status cert-status--verified">Con certificado</span>
+              <h3 class="cert-title">Pseudocódigo</h3>
+              <p class="cert-note">Bases del pensamiento lógico, algoritmos y resolución estructurada de problemas.</p>
+            </div>
+            <div class="cert-actions">
+              <a href="https://academia.conquerblocks.com/certificate/share/fd3502d7-b9b7-4ad7-adab-a5ee03e0c927/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-small">Ver certificado →</a>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="cert-card reveal">
+            <div>
+              <span class="cert-status cert-status--verified">Con certificado</span>
+              <h3 class="cert-title">Linux y la terminal</h3>
+              <p class="cert-note">Navegación, permisos, gestión de archivos y flujo diario desde consola.</p>
+            </div>
+            <div class="cert-actions">
+              <a href="https://academia.conquerblocks.com/certificate/share/baff88fa-2f80-4a96-b9c4-5cfe3a54652d/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-small">Ver certificado →</a>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="cert-card reveal">
+            <div>
+              <span class="cert-status cert-status--verified">Con certificado</span>
+              <h3 class="cert-title">Python</h3>
+              <p class="cert-note">Fundamentos del lenguaje, estructuras de datos, funciones y programación orientada a objetos.</p>
+            </div>
+            <div class="cert-actions">
+              <a href="https://academia.conquerblocks.com/certificate/share/d711b55d-9df8-470b-b849-d5be542119ad/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-small">Ver certificado →</a>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="cert-card reveal">
+            <div>
+              <span class="cert-status cert-status--verified">Con certificado</span>
+              <h3 class="cert-title">Principios SOLID y acceso a Bases de datos</h3>
+              <p class="cert-note">Código desacoplado, mantenible y conexión segura con motores de bases de datos.</p>
+            </div>
+            <div class="cert-actions">
+              <a href="https://academia.conquerblocks.com/certificate/share/748290e9-da34-4d79-b356-4aa3e3d4270b/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-small">Ver certificado →</a>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="cert-card reveal">
+            <div>
+              <span class="cert-status cert-status--verified">Con certificado</span>
+              <h3 class="cert-title">ORM en Python</h3>
+              <p class="cert-note">Mapeo objeto-relacional con SQLAlchemy para trabajar con tablas como objetos.</p>
+            </div>
+            <div class="cert-actions">
+              <a href="https://academia.conquerblocks.com/certificate/share/81b5b5ee-421a-436b-ba5f-02dc080280af/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-small">Ver certificado →</a>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="cert-card reveal">
+            <div>
+              <span class="cert-status cert-status--verified">Con certificado</span>
+              <h3 class="cert-title">Python Avanzado</h3>
+              <p class="cert-note">Patrones avanzados, modularidad, manejo de errores y buenas prácticas de desarrollo.</p>
+            </div>
+            <div class="cert-actions">
+              <a href="https://academia.conquerblocks.com/certificate/share/25d2168b-ff33-473e-b453-5fae105f40b8/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-small">Ver certificado →</a>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="cert-card reveal">
+            <div>
+              <span class="cert-status cert-status--verified">Con certificado</span>
+              <h3 class="cert-title">Git y GitHub</h3>
+              <p class="cert-note">Control de versiones, ramas, repositorios remotos y flujo de trabajo colaborativo.</p>
+            </div>
+            <div class="cert-actions">
+              <a href="https://academia.conquerblocks.com/certificate/share/40be8544-ee60-49fe-aece-b0fd298cc593/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-small">Ver certificado →</a>
+            </div>
+          </article>
+
+          <!-- 8 -->
+          <article class="cert-card reveal">
+            <div>
+              <span class="cert-status cert-status--verified">Con certificado</span>
+              <h3 class="cert-title">SQL</h3>
+              <p class="cert-note">Consultas relacionales, JOINs, subconsultas, agregaciones y diseño de esquemas.</p>
+            </div>
+            <div class="cert-actions">
+              <a href="https://academia.conquerblocks.com/certificate/share/a50c6a6e-1930-492f-ade7-4c50a599433e/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-small">Ver certificado →</a>
+            </div>
+          </article>
+
+          <!-- 9 -->
+          <article class="cert-card cert-card--featured reveal">
+            <div>
+              <span class="cert-status cert-status--practice">Formación aplicada</span>
+              <h3 class="cert-title">IA Google Antigravity, Automatizaciones y agentes</h3>
+              <p class="cert-note">Desarrollo asistido por IA, conexión mediante MCP y gestión de agentes inteligentes.</p>
+            </div>
+            <div class="cert-actions">
+              <a href="#herramientas" class="btn btn-primary btn-small">Ver herramientas →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Conocimientos técnicos y herramientas -->
+    <section id="herramientas" class="section section-cream">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            04 — Especialidades
+          </span>
+          <h2 class="section-title title-reveal">
+            Conocimientos técnicos y <span class="rust-italic">herramientas.</span>
+          </h2>
+          <p class="section-lead">
+            Tecnologías, lenguajes, motores de bases de datos y herramientas con las que he trabajado durante mi formación, organizadas por especialidad.
+          </p>
+        </div>
+
+        <div class="modules-stack">
+          <!-- Módulo 01 -->
+          <article class="module-card reveal">
+            <div>
+              <p class="module-number">01</p>
+              <h3 class="module-title">Programación y desarrollo web</h3>
+              <p class="module-desc">Lógica, lenguajes y bases del desarrollo web.</p>
+            </div>
+            <div class="tool-grid">
+              <div class="tool-chip">
+                <span class="tool-icon tool-icon--rust" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2c-3.8 0-3.8 1.8-3.8 3.8V8h7.6V5.8C15.8 3.8 15.8 2 12 2Z"/><path d="M8.2 8H5.5C3.5 8 2 9.5 2 12s1.5 4 3.5 4h2.7v-2.8a2.8 2.8 0 0 1 2.8-2.8h4.8V8H8.2Z"/><path d="M12 22c3.8 0 3.8-1.8 3.8-3.8V16H8.2v2.2c0 2 0 3.8 3.8 3.8Z"/><path d="M15.8 16h2.7c2 0 3.5-1.5 3.5-4s-1.5-4-3.5-4h-2.7v2.8a2.8 2.8 0 0 1-2.8 2.8H8.2V16h7.6Z"/></svg>
+                </span>
+                <div class="tool-info"><h4>Python</h4><p>Lenguaje principal de backend</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h10M4 18h14"/></svg>
+                </span>
+                <div class="tool-info"><h4>Fundamentos y pseudocódigo</h4><p>Lógica y algoritmos</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="8.5" y="14" width="7" height="7" rx="1"/><path d="M6.5 10v2h11v-2M12 12v2"/></svg>
+                </span>
+                <div class="tool-info"><h4>Programación orientada a objetos (POO)</h4><p>Clases, herencia y encapsulación</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon tool-icon--rust" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 3 1.5 16L12 21l6.5-2L20 3H4Z"/><path d="M8 8h8l-.3 3.5H9.5l.2 2.5h5.8l-.4 4-3.1 1-3.1-1-.2-2"/></svg>
+                </span>
+                <div class="tool-info"><h4>HTML5</h4><p>Estructura semántica web</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 3 1.5 16L12 21l6.5-2L20 3H4Z"/><path d="M8.5 8h7l-.5 4H9.5m5.5 0-.4 4.5-2.6.8-2.6-.8-.2-1.8"/></svg>
+                </span>
+                <div class="tool-info"><h4>CSS3</h4><p>Diseño, maquetación y responsive</p></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Módulo 02 -->
+          <article class="module-card reveal">
+            <div>
+              <p class="module-number">02</p>
+              <h3 class="module-title">Bases de datos y gestión de información</h3>
+              <p class="module-desc">Almacenar, consultar y relacionar datos.</p>
+            </div>
+            <div class="tool-grid">
+              <div class="tool-chip">
+                <span class="tool-icon tool-icon--rust" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>
+                </span>
+                <div class="tool-info"><h4>MySQL</h4><p>Motor relacional SQL</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 7h10v10H7z"/><path d="M3 3h4v4H3zM17 3h4v4h-4zM3 17h4v4H3zM17 17h4v4h-4z"/></svg>
+                </span>
+                <div class="tool-info"><h4>SQLAlchemy (ORM)</h4><p>Mapeo objeto-relacional</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon tool-icon--rust" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>
+                </span>
+                <div class="tool-info"><h4>Supabase</h4><p>Backend y PostgreSQL gestionado</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="12" r="5"/><circle cx="16" cy="12" r="5"/></svg>
+                </span>
+                <div class="tool-info"><h4>Consultas SQL: JOINs y subconsultas</h4><p>Cruce y análisis de datos</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="7" height="6" rx="1"/><rect x="14" y="14" width="7" height="6" rx="1"/><path d="M10 7h4v10"/></svg>
+                </span>
+                <div class="tool-info"><h4>Relaciones entre tablas</h4><p>Claves primarias y foráneas</p></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Módulo 03 -->
+          <article class="module-card reveal">
+            <div>
+              <p class="module-number">03</p>
+              <h3 class="module-title">Control de versiones y entornos de desarrollo</h3>
+              <p class="module-desc">Herramientas del día a día para escribir, versionar y gestionar código.</p>
+            </div>
+            <div class="tool-grid">
+              <div class="tool-chip">
+                <span class="tool-icon tool-icon--rust" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M6 8.5v7"/><path d="M18 8.5A8.5 8.5 0 0 1 8.5 17"/></svg>
+                </span>
+                <div class="tool-info"><h4>Git</h4><p>Control de versiones y ramas</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+                </span>
+                <div class="tool-info"><h4>GitHub</h4><p>Repositorios y colaboración</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon tool-icon--rust" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m17 3 4 2v14l-4 2-11-9 11-9Z"/><path d="m3 8 4 4-4 4"/></svg>
+                </span>
+                <div class="tool-info"><h4>Visual Studio Code</h4><p>Editor principal de código</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3"/><path d="M13 15h4"/></svg>
+                </span>
+                <div class="tool-info"><h4>Linux y terminal</h4><p>Entorno de sistema y consola</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 7h14l-9 10h9"/></svg>
+                </span>
+                <div class="tool-info"><h4>Zsh</h4><p>Shell interactiva avanzada</p></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Módulo 04 -->
+          <article class="module-card reveal">
+            <div>
+              <p class="module-number">04</p>
+              <h3 class="module-title">Inteligencia artificial aplicada al desarrollo</h3>
+              <p class="module-desc">Herramientas y flujos trabajados en el módulo IA Google Antigravity.</p>
+            </div>
+            <div class="tool-grid">
+              <div class="tool-chip">
+                <span class="tool-icon tool-icon--rust" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4 20l8-4 8 4-8-17Z"/></svg>
+                </span>
+                <div class="tool-info"><h4>Google Antigravity</h4><p>Entorno de desarrollo asistido por IA para crear, organizar y revisar proyectos web.</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
+                </span>
+                <div class="tool-info"><h4>Google NotebookLM</h4><p>Organización y análisis de documentación con IA.</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+                </span>
+                <div class="tool-info"><h4>Google Stitch</h4><p>Generación de interfaces y propuestas de diseño.</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon tool-icon--rust" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="18" cy="17" r="2.5"/><path d="m8.3 11 7.4-3M8.3 13l7.4 3"/></svg>
+                </span>
+                <div class="tool-info"><h4>Model Context Protocol (MCP)</h4><p>Conexión de herramientas externas con modelos de IA, como Stitch con Antigravity.</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 4v8l5.5 3.2"/><path d="M12 12 6.5 15.2"/></svg>
+                </span>
+                <div class="tool-info"><h4>Tecnologías y servicios de OpenAI</h4><p>Exploración de modelos y herramientas de IA de OpenAI.</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="9" y="14" width="6" height="6" rx="1"/><path d="M7 10v2h10v-2M12 12v2"/></svg>
+                </span>
+                <div class="tool-info"><h4>Open Agent Manager</h4><p>Creación, entrenamiento y gestión de agentes de IA y automatización de flujos.</p></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Módulo 05 -->
+          <article class="module-card reveal">
+            <div>
+              <p class="module-number">05</p>
+              <h3 class="module-title">Infraestructura y despliegue web</h3>
+              <p class="module-desc">Plataformas para publicar y poner en funcionamiento aplicaciones web.</p>
+            </div>
+            <div class="tool-grid">
+              <div class="tool-chip">
+                <span class="tool-icon tool-icon--rust" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6.5 18h11a4 4 0 0 0 .8-7.9A5.5 5.5 0 0 0 7.7 8.5 4.2 4.2 0 0 0 6.5 18Z"/></svg>
+                </span>
+                <div class="tool-info"><h4>Cloudflare</h4><p>Gestión y configuración básica de proyectos y servicios web.</p></div>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 3 7l9 5 9-5-9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg>
+                </span>
+                <div class="tool-info"><h4>Cloudflare Pages</h4><p>Despliegue de páginas estáticas conectado a repositorios de GitHub.</p></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contacto y Redes Sociales -->
+    <section id="contacto" class="section">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            05 — Contacto
+          </span>
+          <h2 class="section-title title-reveal">
+            ¿Hablamos o compartimos <span class="rust-italic">un proyecto?</span>
+          </h2>
+          <p class="section-lead">
+            Si quieres proponer una colaboración, comentarme una idea, compartir un proyecto interesante o simplemente saludar, estaré encantada de leerte (prometo responder bastante más rápido que una consulta SQL sin índice).
+          </p>
+
+          <div class="contact-list">
+            <div class="contact-row">
+              <div>
+                <span class="contact-row-label">Correo electrónico</span>
+                <a href="mailto:bego.navarrete@gmail.com" class="contact-row-value">bego.navarrete@gmail.com</a>
+              </div>
+              <button type="button" id="copy-email-btn" class="btn btn-secondary btn-small">Copiar correo</button>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <span class="contact-row-label">Teléfono</span>
+                <a href="tel:+34661541271" class="contact-row-value">+34 661 54 12 71</a>
+              </div>
+              <a href="tel:+34661541271" class="btn btn-secondary btn-small">Llamar</a>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <span class="contact-row-label">GitHub</span>
+                <a href="https://github.com/begogarcianavarrete" target="_blank" rel="noopener noreferrer" class="contact-row-value">Begoña García</a>
+              </div>
+              <a href="https://github.com/begogarcianavarrete" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-small">Ver GitHub →</a>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <span class="contact-row-label">LinkedIn</span>
+                <span class="contact-row-value">Perfil en construcción</span>
+              </div>
+              <span class="contact-row-note">Poniéndolo guapo, ¡vuelve pronto!</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card reveal">
+          <h3 class="form-title">Envíame un mensaje o comparte tu proyecto</h3>
+          <p class="form-subtitle">
+            Cuéntame qué tienes entre manos y vemos cómo darle forma.
+          </p>
+
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name" class="form-label">Nombre</label>
+              <input type="text" id="contact-name" name="name" class="form-input" placeholder="¿Cómo te llamas?" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email" class="form-label">Correo electrónico</label>
+              <input type="email" id="contact-email" name="email" class="form-input" placeholder="tu@correo.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Mensaje o proyecto</label>
+              <textarea id="contact-message" name="message" class="form-textarea" placeholder="Cuéntame tu idea, duda o proyecto..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Enviar mensaje</button>
+            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year"></span> Begoña García — Desarrollo Web Full Stack</p>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
