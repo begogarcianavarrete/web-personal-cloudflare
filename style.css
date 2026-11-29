@@ -383,8 +383,8 @@ h1, h2, h3 {
 }
 
 .hero-photo-wrap {
-  width: 152px;
-  height: 185px;
+  width: 118px;
+  height: 144px;
   flex-shrink: 0;
   overflow: hidden;
   border-radius: var(--radius-editorial);
